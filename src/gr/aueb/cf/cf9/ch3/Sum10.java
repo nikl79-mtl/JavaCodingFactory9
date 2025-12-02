@@ -1,0 +1,30 @@
+package gr.aueb.cf.cf9.ch3;
+
+/**
+ * Sum of 10 numbers from 1 to 10
+ */
+
+public class Sum10 {
+
+    public static void main(String[] args) {
+        int sum = 0;
+        int i = 1;
+        int mul = 1;
+        int j = 1;
+
+        while (i <=10 ) {
+            sum += i;
+            i++;
+        }
+
+        while (j <=10 ) {
+            System.out.print(mul + "*" + j);
+            mul *=j;
+            System.out.println(" = "+mul);
+            j++;
+        }
+
+        System.out.printf("the sum is %d! \n", sum);
+        System.out.printf("the product is %d!", mul);
+    }
+}
